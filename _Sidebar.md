@@ -2,6 +2,7 @@
 - [Deployment](Deployment)
 - [Design](Design)
 - [Roadmap](Roadmap)
+- [Security audit, November 2026 (v3.0)](Security-audit,-November-2026-(v3.0))
 
 **Architecture decision records**
 
