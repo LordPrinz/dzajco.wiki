@@ -75,3 +75,4 @@ The image is for development and tests only. Production is the Cloudflare Worker
 | [0005](ADR-0005-Stats-visibility-public-totals,-owner-details) | Stats visibility: public totals, owner details | Accepted |
 | [0006](ADR-0006-One-package-and-two-test-runners) | One package and two test runners | Accepted |
 | [0007](ADR-0007-Rate-limiting-Rate-Limiting-bindings-plus-a-WAF-rule) | Rate limiting: Rate Limiting bindings plus a WAF rule | Accepted |
+| [0008](ADR-0008-Visitor-settings-rendered-into-the-HTML) | Visitor settings rendered into the HTML | Accepted |

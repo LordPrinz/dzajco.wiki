@@ -13,3 +13,4 @@
 - [0005 Stats visibility: public totals, owner details](ADR-0005-Stats-visibility-public-totals,-owner-details)
 - [0006 One package and two test runners](ADR-0006-One-package-and-two-test-runners)
 - [0007 Rate limiting: Rate Limiting bindings plus a WAF rule](ADR-0007-Rate-limiting-Rate-Limiting-bindings-plus-a-WAF-rule)
+- [0008 Visitor settings rendered into the HTML](ADR-0008-Visitor-settings-rendered-into-the-HTML)
